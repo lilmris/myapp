@@ -1,0 +1,103 @@
+:root{
+	--accent:#ffce00;
+	--bg-start:#4b6cb7;
+	--bg-end:#182848;
+}
+
+.tc-header{
+	background: linear-gradient(90deg,var(--bg-start),var(--bg-end));
+	color:#fff;
+	padding:18px 0;
+	box-shadow:0 2px 6px rgba(0,0,0,0.15);
+}
+
+.tc-container{
+	max-width:1100px;
+	margin:0 auto;
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	gap:16px;
+	padding:0 16px;
+}
+
+.tc-brand{
+	display:flex;
+	flex-direction:column;
+}
+
+.tc-logo{
+	margin:0;
+	font-size:1.25rem;
+	letter-spacing:0.4px;
+}
+
+.tc-tagline{
+	font-size:0.85rem;
+	opacity:0.9;
+}
+
+.tc-nav a{
+	color:rgba(255,255,255,0.95);
+	margin:0 10px;
+	text-decoration:none;
+	font-weight:600;
+}
+
+.tc-cta .tc-enroll{
+	background:var(--accent);
+	color:#111;
+	padding:8px 14px;
+	border-radius:6px;
+	text-decoration:none;
+	font-weight:700;
+}
+
+@media (max-width:640px){
+	.tc-container{flex-direction:column;align-items:flex-start}
+	.tc-nav{display:flex;gap:10px;flex-wrap:wrap}
+}
+
+.tc-main{
+	padding:40px 0;
+	background:linear-gradient(180deg, rgba(255,255,255,0.03), transparent);
+	color:#fff;
+}
+
+.tc-footer{
+	background:#0f1724;
+	color:#cbd5e1;
+	padding-top:28px;
+}
+
+.tc-footer .tc-container{display:flex;gap:20px;align-items:flex-start}
+.tc-footer .tc-col{flex:1;min-width:160px}
+.tc-footer h4{margin:0 0 8px 0;color:#fff}
+.tc-footer a{color:var(--accent);text-decoration:none}
+
+.tc-bottom{border-top:1px solid rgba(255,255,255,0.04);padding:12px 0;margin-top:18px}
+.tc-bottom small{color:#94a3b8}
+.tc-social{margin-left:auto;display:flex;gap:12px}
+.tc-social a{color:#94a3b8;text-decoration:none}
+
+@media (max-width:640px){
+	.tc-footer .tc-container{flex-direction:column;gap:12px}
+	.tc-social{margin-left:0}
+}
+
+/* Sidebar layout */
+.tc-layout{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:start}
+
+.tc-sidebar{background:rgba(255,255,255,0.03);padding:18px;border-radius:8px}
+.tc-sidebar-title{margin:0 0 8px 0;color:var(--accent)}
+.tc-subjects{list-style:none;padding:0;margin:0}
+.tc-subjects li{margin:8px 0}
+.tc-subjects li a{color:#e6eefc;text-decoration:none;display:block;padding:8px 10px;border-radius:6px}
+.tc-subjects li.active a{background:rgba(255,206,0,0.12);color:#111;font-weight:700}
+
+.tc-content{background:transparent;padding:6px 0}
+
+@media (max-width:900px){
+  .tc-layout{grid-template-columns:1fr;}
+  .tc-sidebar{order:0;width:100%}
+}
